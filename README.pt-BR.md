@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # geo-measurement-protocol
 
@@ -22,8 +22,9 @@ não um software, e não consulta IA nenhuma por você.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
-- [Projetos relacionados](#projetos-relacionados)
 - [Como citar](#como-citar)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -159,13 +160,6 @@ O protocolo vem da rotina de medição usada internamente desde 2026 no
 recomendação por IA, generalizada aqui para uso público, sem dado de
 cliente, sem medição interna e sem regra específica de site.
 
-## Projetos relacionados
-
-- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger), do autor: registro de rodadas de citação por linha de comando.
-- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report), do autor: tráfego de indicação de assistentes de IA em exportações do GA4.
-- [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization), do autor: lista curada sobre Generative Engine Optimization.
-- [Método Rodada de Citação](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/): verbete público do glossário da agência do autor.
-
 ## Como citar
 
 Use os metadados do [CITATION.cff](CITATION.cff), ou:
@@ -173,6 +167,25 @@ Use os metadados do [CITATION.cff](CITATION.cff), ou:
 > Ferraz, L. (2026). *GEO Measurement Protocol* (Versão 1.0.0). https://github.com/LucasFerrazSEO/geo-measurement-protocol
 
 Cite sempre a versão do protocolo usada na sua medição.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é Método Rodada de Citação?](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (verbete do glossário da Lucas Ferraz SEO): o método de GEO que mede em rodadas se a IA cita a empresa, e as etapas.
+- [Protocolo de medição de IA com versão e changelog](https://lucasferraz.com/blog/protocolo-de-medicao-com-versao/) (artigo no lucasferraz.com): o que quebra a comparação de visibilidade em IA ao longo do tempo e o que versionar para evitar.
+- [Vocabulário de medição de citação por IA](https://lucasferraz.com/vocabulario-de-medicao/) (página no lucasferraz.com): os termos para medir citação e recomendação por IA, cada um com fórmula ou critério.
+- [Como desenhar prompts para medir visibilidade em IA](https://lucasferraz.com/blog/prompts-para-medir-visibilidade-em-ia/) (artigo no lucasferraz.com): intenção, variantes, neutralização de conta e memória, localização e tamanho da amostra no conjunto de prompts.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI que registra rodadas de citação em IA e calcula o share of voice por marca.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): Relatório do GA4 com sessões e conversões vindas de assistentes de IA, pela origem real.
+- [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization): Lista curada e conferida de fontes primárias sobre Generative Engine Optimization.
+- [llm-api-python](https://github.com/LucasFerrazSEO/llm-api-python): Scripts Python prontos para enviar um prompt a 13 APIs de IA e receber a resposta.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI que pontua a prontidão técnica de um site para a busca com IA (llms.txt, bots de IA no robots.txt, schema de entidade).
 
 ## Como contribuir
 
