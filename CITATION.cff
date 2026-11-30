@@ -6,6 +6,7 @@ abstract: "An open, reproducible protocol for measuring whether a brand or URL i
 authors:
   - family-names: Ferraz
     given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
     website: "https://lucasferraz.com"
 version: 1.0.0
 date-released: 2026-09-28
@@ -25,6 +26,7 @@ preferred-citation:
   authors:
     - family-names: Ferraz
       given-names: Lucas
+      orcid: "https://orcid.org/0009-0004-1265-7226"
       website: "https://lucasferraz.com"
   version: 1.0.0
   year: 2026
