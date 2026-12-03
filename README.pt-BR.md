@@ -13,6 +13,8 @@ que conta como citação, como tratar a recusa e como calcular cada métrica,
 com fórmulas explícitas. É um protocolo em texto com modelos de registro,
 não um software, e não consulta IA nenhuma por você.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
