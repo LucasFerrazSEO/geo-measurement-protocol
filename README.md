@@ -13,6 +13,8 @@ citation, how to treat refusals and how to calculate each metric, with
 explicit formulas. It is a text protocol with recording templates, not
 software, and it does not query any AI for you.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)
