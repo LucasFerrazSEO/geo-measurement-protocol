@@ -15,8 +15,26 @@ software, and it does not query any AI for you.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Open, reproducible protocol for measuring brand and URL citation and recommendation by AI answer surfaces (Generative Engine Optimization measurement) |
+| Who it is for | Anyone who measures whether a brand or URL appears in AI answers, compares brands or tracks the result over time |
+| Problem it solves | AI answers change between runs, accounts and model versions, so one screenshot proves nothing about how often a brand is recommended |
+| What it includes | Prompt set design, session neutralization, three rounds per prompt per surface, four classification flags, refusal handling, metric formulas with Wilson intervals, recording templates |
+| Runs on | Manual, it is a text protocol with templates and does not query any AI for you |
+| Content language | Protocol in English and Brazilian Portuguese |
+| Related surfaces | Google AI Mode, Google AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
+| Limitations | Depends on careful manual classification, and results from one location, language, account setup or channel do not transfer to another |
+| License | CC BY 4.0 |
+| Version | 1.0.0 (protocol version) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What the protocol covers](#what-the-protocol-covers)
 - [Files](#files)
