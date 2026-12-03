@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Limitaciones | Depende de una clasificación manual cuidadosa, y los resultados de una ubicación, idioma, configuración de cuenta o canal no se trasladan a otros |
 | Licencia | CC BY 4.0 |
 | Versión | 1.0.0 (versión del protocolo) |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
