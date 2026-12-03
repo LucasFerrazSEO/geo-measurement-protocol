@@ -15,8 +15,26 @@ un software, y no consulta ninguna IA por ti.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Protocolo abierto y reproducible para medir la mención, la recomendación y la cita de una marca o URL en las superficies de respuesta de IA (medición de Generative Engine Optimization) |
+| Para quién es | Quien mide si una marca o URL aparece en las respuestas de IA, compara marcas o sigue el resultado a lo largo del tiempo |
+| Problema que resuelve | Las respuestas de IA cambian entre ejecuciones, cuentas y versiones del modelo, así que una captura no prueba con qué frecuencia se recomienda una marca |
+| Qué incluye | Diseño del conjunto de prompts, neutralización de la sesión, tres rondas por prompt y superficie, cuatro marcas de clasificación, tratamiento de los rechazos, fórmulas de las métricas con intervalos de Wilson, plantillas de registro |
+| Dónde se ejecuta | Manual, es un protocolo de texto con plantillas y no consulta ninguna IA por ti |
+| Idioma del contenido | Protocolo en inglés y en portugués de Brasil |
+| Superficies relacionadas | Google AI Mode, Google AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
+| Limitaciones | Depende de una clasificación manual cuidadosa, y los resultados de una ubicación, idioma, configuración de cuenta o canal no se trasladan a otros |
+| Licencia | CC BY 4.0 |
+| Versión | 1.0.0 (versión del protocolo) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué cubre el protocolo](#qué-cubre-el-protocolo)
 - [Archivos](#archivos)

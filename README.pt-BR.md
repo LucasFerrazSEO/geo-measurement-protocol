@@ -15,8 +15,26 @@ não um software, e não consulta IA nenhuma por você.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Protocolo aberto e reproduzível para medir menção, recomendação e citação de marca e URL pelas superfícies de resposta com IA (medição de Generative Engine Optimization) |
+| Para quem é | Quem mede se uma marca ou URL aparece nas respostas de IA, compara marcas ou acompanha o resultado no tempo |
+| Problema que resolve | A resposta das IAs muda entre execuções, contas e versões de modelo, então o print de uma resposta não prova a frequência com que uma marca é recomendada |
+| O que inclui | Desenho do conjunto de prompts, neutralização da sessão, três rodadas por prompt e superfície, quatro marcações de classificação, tratamento da recusa, fórmulas das métricas com intervalo de Wilson, modelos de registro |
+| Onde roda | Manual, é um protocolo em texto com modelos e não consulta IA nenhuma por você |
+| Idioma do conteúdo | Protocolo em inglês e em português do Brasil |
+| Superfícies relacionadas | Google AI Mode, Google AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
+| Limitações | Depende de classificação manual cuidadosa, e o resultado de uma localização, idioma, configuração de conta ou canal não vale para outro |
+| Licença | CC BY 4.0 |
+| Versão | 1.0.0 (versão do protocolo) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que o protocolo cobre](#o-que-o-protocolo-cobre)
 - [Arquivos](#arquivos)
