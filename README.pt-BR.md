@@ -13,7 +13,7 @@ que conta como citação, como tratar a recusa e como calcular cada métrica,
 com fórmulas explícitas. É um protocolo em texto com modelos de registro,
 não um software, e não consulta IA nenhuma por você.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -29,7 +29,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Limitações | Depende de classificação manual cuidadosa, e o resultado de uma localização, idioma, configuração de conta ou canal não vale para outro |
 | Licença | CC BY 4.0 |
 | Versão | 1.0.0 (versão do protocolo) |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -190,12 +190,9 @@ Cite sempre a versão do protocolo usada na sua medição.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é Método Rodada de Citação?](https://lucasferrazseo.com/glossario/metodo-rodada-de-citacao/) (verbete do glossário da Lucas Ferraz SEO): o método de GEO que mede em rodadas se a IA cita a empresa, e as etapas.
 - [Protocolo de medição de IA com versão e changelog](https://lucasferraz.com/blog/protocolo-de-medicao-com-versao/) (artigo no lucasferraz.com): o que quebra a comparação de visibilidade em IA ao longo do tempo e o que versionar para evitar.
-- [Vocabulário de medição de citação por IA](https://lucasferraz.com/vocabulario-de-medicao/) (página no lucasferraz.com): os termos para medir citação e recomendação por IA, cada um com fórmula ou critério.
-- [Como desenhar prompts para medir visibilidade em IA](https://lucasferraz.com/blog/prompts-para-medir-visibilidade-em-ia/) (artigo no lucasferraz.com): intenção, variantes, neutralização de conta e memória, localização e tamanho da amostra no conjunto de prompts.
 
 ## Repositórios relacionados
 
