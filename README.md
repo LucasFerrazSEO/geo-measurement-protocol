@@ -186,6 +186,7 @@ This page explains the subject in more depth. It is written in Brazilian Portugu
 
 Other open source repositories by the same author:
 
+- [topical-map-seo-geo](https://github.com/LucasFerrazSEO/topical-map-seo-geo): Open method, file format, validator and examples to plan which pages a site needs.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI that logs AI citation rounds and calculates share of voice per brand.
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): GA4 report of sessions and conversions from AI assistants, by real referrer.
 - [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization): Curated, verified list of primary sources on Generative Engine Optimization.

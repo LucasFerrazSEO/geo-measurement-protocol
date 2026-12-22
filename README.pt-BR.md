@@ -198,6 +198,7 @@ Esta página explica o assunto com mais profundidade.
 
 Outros repositórios de código aberto do mesmo autor:
 
+- [topical-map-seo-geo](https://github.com/LucasFerrazSEO/topical-map-seo-geo): Método aberto, formato de arquivo, validador e exemplos para planejar de quais páginas um site precisa.
 - [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger): CLI que registra rodadas de citação em IA e calcula o share of voice por marca.
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): Relatório do GA4 com sessões e conversões vindas de assistentes de IA, pela origem real.
 - [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization): Lista curada e conferida de fontes primárias sobre Generative Engine Optimization.
