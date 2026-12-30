@@ -2,7 +2,7 @@
 
 # Protocolo de Medição de GEO
 
-Versão 1.0.0, 2026-09-28. Autor: Lucas Ferraz. Licença: CC BY 4.0.
+Versão 2.0.0, 2026-12-29. Autor: Lucas Ferraz. Licença: CC BY 4.0.
 
 Este documento define um procedimento manual e reproduzível para observar
 se uma marca ou uma URL é mencionada, recomendada, citada como fonte ou
@@ -178,10 +178,11 @@ not_neutralized` e sai de todas as métricas.
   privada nova e uma busca nova.
 - **Por que três.** A resposta de IA varia entre execuções da mesma
   pergunta na mesma superfície. Uma execução é caso isolado. Três é o menor
-  número ímpar que permite leitura por maioria: o resultado é `stable`
-  quando se repete em pelo menos 2 de 3 rodadas, e `oscillating` quando
-  não. Mais rodadas melhoram a precisão e são bem-vindas, mas o protocolo
-  exige no mínimo três.
+  número ímpar que produz um resultado de maioria, mas maioria não prova
+  estabilidade: com resultado de sim ou não, pelo menos 2 de 3 rodadas
+  sempre coincidem. O resultado só é `stable` quando todas as rodadas
+  válidas coincidem (seção 9). Mais rodadas melhoram a precisão e são
+  bem-vindas, mas o protocolo exige no mínimo três.
 - **Janela de tempo.** Todas as rodadas de uma onda (todos os prompts,
   todas as superfícies) rodam dentro de uma janela declarada, recomendada
   em 48 horas ou menos, para que uma atualização de modelo não parta a onda
@@ -285,10 +286,17 @@ de recomendação usa `R` no lugar de `M`.
 
     posicao_media(b) = soma de posicao(b, rodada) / M(b)
 
-**Estabilidade** (por prompt e superfície): `stable` quando o mesmo
-resultado para a marca (presente ou ausente) acontece em pelo menos 2 das 3
-rodadas válidas, `oscillating` quando não. Com menos de 2 rodadas válidas,
-`insufficient`.
+**Estabilidade** (por prompt e superfície), para o resultado da marca
+(presente ou ausente):
+
+- `oscillating`: pelo menos uma rodada válida difere das outras.
+- `stable`: pelo menos 3 rodadas válidas, todas com o mesmo resultado.
+- `insufficient`: menos de 3 rodadas válidas, sem diferença entre elas.
+
+Escreva sempre o `X/N` ao lado do rótulo. O rótulo descreve as rodadas
+feitas, não a taxa real: uma marca que aparece em metade de todas as
+respostas ainda dá três rodadas iguais em 1 de cada 4 conjuntos de três. O
+intervalo de Wilson para 3 de 3 vai de mais ou menos 0,44 a 1,00.
 
 **Taxa de acionamento do AI Overviews**
 
@@ -356,8 +364,24 @@ porque ele não tem status de recusa e contaria a rodada como ausência.
   isolada.
 - Antes de mudar a página medida, rode uma onda de linha de base. Depois da
   mudança, agende a onda de acompanhamento para 2 a 4 semanas depois.
-- Diferença menor que a sobreposição dos intervalos de Wilson das duas
-  ondas não é relatada como mudança.
+- **Teste a própria diferença.** Só relate mudança quando o intervalo de 95%
+  da diferença entre as duas taxas não incluir o zero. Use o método híbrido
+  de Newcombe, que parte dos limites de Wilson da seção 9. Com `p1`, `l1`,
+  `u1` na primeira onda e `p2`, `l2`, `u2` na segunda:
+
+      d = p2 - p1
+      inferior = d - raiz( (p2 - l2)^2 + (u1 - p1)^2 )
+      superior = d + raiz( (u2 - p2)^2 + (p1 - l1)^2 )
+
+  Exemplo: 12 de 60 na primeira onda e 20 de 60 na segunda dão uma diferença
+  de 13 pontos, com intervalo de mais ou menos -3 a +28 pontos. O intervalo
+  inclui o zero, então nenhuma mudança é relatada.
+- Intervalo que inclui o zero não prova que nada mudou. Escreva "nenhuma
+  mudança demonstrada com esta amostra" e publique o intervalo.
+- A fórmula trata as rodadas como independentes. Rodadas do mesmo prompt
+  tendem a coincidir, então uma taxa que junta várias rodadas por prompt
+  costuma ter intervalo real mais largo que o calculado. Quando o intervalo
+  exclui o zero por pouco, repita a onda antes de declarar a mudança.
 
 ## 12. Ameaças à validade e como relatar
 
@@ -374,7 +398,7 @@ porque ele não tem status de recusa e contaria a rodada como ausência.
 
 Todo resultado publicado deve trazer uma linha neste formato:
 
-    Protocolo v1.0.0 | conjunto de prompts v1 (N prompts) | superfícies: ... | canal: ... |
+    Protocolo v2.0.0 | conjunto de prompts v1 (N prompts) | superfícies: ... | canal: ... |
     localização: ... | idioma: ... | janela: AAAA-MM-DD a AAAA-MM-DD |
     rodadas válidas: V de T (recusas: r) | leitura: manual
 
@@ -414,6 +438,20 @@ duas lado a lado, sem cruzar.
   teste paralelo: três prompts, três rodadas cada, aprovado quando pelo
   menos 2 de 3 rodadas são válidas em pelo menos 2 dos 3 prompts. Resultado
   medido antes da troca não é comparado como mesma condição.
+
+### Histórico de versões
+
+- **2.0.0 (2026-12-29).** Duas regras corrigidas. (1) O rótulo `stable` pedia
+  2 de 3 rodadas iguais, condição que todo conjunto de três resultados de sim
+  ou não cumpre, então não separava nada. Agora todas as rodadas válidas, no
+  mínimo três, precisam coincidir. (2) A mudança entre ondas era aceita
+  quando a diferença superava a sobreposição dos dois intervalos de Wilson, o
+  que aceita diferenças que a amostra não sustenta. Agora o intervalo da
+  diferença não pode incluir o zero. As regras de contagem, as taxas e os
+  intervalos de Wilson são os mesmos da 1.0.0, então as taxas continuam
+  comparáveis. Rótulos de estabilidade e afirmações de mudança feitos na
+  1.0.0 devem ser recalculados a partir do registro das rodadas.
+- **1.0.0 (2026-09-28).** Primeira versão pública.
 
 ## Relacionados
 

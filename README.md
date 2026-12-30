@@ -2,7 +2,7 @@
 
 # geo-measurement-protocol
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Protocol version 1.0.0](https://img.shields.io/badge/protocol-v1.0.0-blue.svg)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Protocol version 2.0.0](https://img.shields.io/badge/protocol-v2.0.0-blue.svg)
 
 `geo-measurement-protocol` is an open, reproducible protocol for measuring
 whether a brand or a URL is mentioned, recommended, cited as a source or
@@ -28,7 +28,7 @@ Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization s
 | Related surfaces | Google AI Mode, Google AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
 | Limitations | Depends on careful manual classification, and results from one location, language, account setup or channel do not transfer to another |
 | License | CC BY 4.0 |
-| Version | 1.0.0 (protocol version) |
+| Version | 2.0.0 (protocol version) |
 | Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
@@ -134,8 +134,9 @@ conditions. It does not control, predict or guarantee any answer.
 
 **Why three rounds and not one?**
 Because the same question gets different answers on the same surface. One
-run is an anecdote. Three is the smallest odd number that allows a majority
-reading (stable when the result repeats in at least 2 of 3 rounds).
+run is an anecdote. Three is the smallest odd number that gives a majority
+outcome. The result is labelled stable only when all valid rounds agree,
+because at least 2 of 3 yes or no outcomes always do.
 
 **Why is a refusal kept out of the denominator?**
 A refusal says nothing about whether the brand would have been named.
@@ -172,7 +173,7 @@ no internal measurements and no site-specific rules.
 
 Use the metadata in [CITATION.cff](CITATION.cff), or:
 
-> Ferraz, L. (2026). *GEO Measurement Protocol* (Version 1.0.0). https://github.com/LucasFerrazSEO/geo-measurement-protocol
+> Ferraz, L. (2026). *GEO Measurement Protocol* (Version 2.0.0). https://github.com/LucasFerrazSEO/geo-measurement-protocol
 
 Always cite the protocol version used in your measurement.
 

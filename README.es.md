@@ -2,7 +2,7 @@
 
 # geo-measurement-protocol
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Protocol version 1.0.0](https://img.shields.io/badge/protocol-v1.0.0-blue.svg)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) ![Protocol version 2.0.0](https://img.shields.io/badge/protocol-v2.0.0-blue.svg)
 
 `geo-measurement-protocol` es un protocolo abierto y reproducible para medir
 si una marca o una URL es mencionada, recomendada, citada como fuente o
@@ -28,7 +28,7 @@ Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Opt
 | Superficies relacionadas | Google AI Mode, Google AI Overviews, Gemini, Perplexity, ChatGPT, Claude |
 | Limitaciones | Depende de una clasificación manual cuidadosa, y los resultados de una ubicación, idioma, configuración de cuenta o canal no se trasladan a otros |
 | Licencia | CC BY 4.0 |
-| Versión | 1.0.0 (versión del protocolo) |
+| Versión | 2.0.0 (versión del protocolo) |
 | Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
@@ -144,9 +144,9 @@ condiciones declaradas. No controla, predice ni garantiza ninguna respuesta.
 
 **¿Por qué tres rondas y no una?**
 Porque la misma pregunta recibe respuestas distintas en la misma superficie.
-Una ejecución es una anécdota. Tres es el menor número impar que permite una
-lectura por mayoría (estable cuando el resultado se repite en al menos 2 de
-3 rondas).
+Una ejecución es una anécdota. Tres es el menor número impar que produce un
+resultado de mayoría. El resultado solo es estable cuando coinciden todas las
+rondas válidas, porque al menos 2 de 3 respuestas de sí o no siempre coinciden.
 
 **¿Por qué un rechazo queda fuera del denominador?**
 Un rechazo no dice nada sobre si la marca habría sido nombrada. Contarlo
@@ -184,7 +184,7 @@ clientes, sin mediciones internas y sin reglas específicas de un sitio.
 
 Usa los metadatos de [CITATION.cff](CITATION.cff), o:
 
-> Ferraz, L. (2026). *GEO Measurement Protocol* (Version 1.0.0). https://github.com/LucasFerrazSEO/geo-measurement-protocol
+> Ferraz, L. (2026). *GEO Measurement Protocol* (Version 2.0.0). https://github.com/LucasFerrazSEO/geo-measurement-protocol
 
 Cita siempre la versión del protocolo usada en tu medición.
 

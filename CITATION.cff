@@ -8,8 +8,8 @@ authors:
     given-names: Lucas
     orcid: "https://orcid.org/0009-0004-1265-7226"
     website: "https://lucasferraz.com"
-version: 1.0.0
-date-released: 2026-09-28
+version: 2.0.0
+date-released: 2026-12-29
 license: CC-BY-4.0
 repository-code: "https://github.com/LucasFerrazSEO/geo-measurement-protocol"
 url: "https://github.com/LucasFerrazSEO/geo-measurement-protocol"
@@ -28,8 +28,8 @@ preferred-citation:
       given-names: Lucas
       orcid: "https://orcid.org/0009-0004-1265-7226"
       website: "https://lucasferraz.com"
-  version: 1.0.0
+  version: 2.0.0
   year: 2026
-  date-published: 2026-09-28
+  date-published: 2026-12-29
   url: "https://github.com/LucasFerrazSEO/geo-measurement-protocol"
   license: CC-BY-4.0

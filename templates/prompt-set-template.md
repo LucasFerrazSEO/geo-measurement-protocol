@@ -11,7 +11,7 @@ Replace everything inside braces. Delete this paragraph when the set is ready.
 |---|---|
 | Prompt set version | v1 |
 | Created | {YYYY-MM-DD} |
-| Protocol version | 1.0.0 |
+| Protocol version | 2.0.0 |
 | Brand under study | {canonical brand name} |
 | Comparison set (B) | {Brand 01, Brand 02, ...} (declared before the first wave) |
 | Surfaces | {google_ai_mode, google_aio, gemini, perplexity, chatgpt, claude} |

@@ -12,7 +12,7 @@ estiver pronto.
 |---|---|
 | Versão do conjunto | v1 |
 | Criado em | {AAAA-MM-DD} |
-| Versão do protocolo | 1.0.0 |
+| Versão do protocolo | 2.0.0 |
 | Marca estudada | {nome canônico da marca} |
 | Conjunto de comparação (B) | {Marca 01, Marca 02, ...} (declarado antes da primeira onda) |
 | Superfícies | {google_ai_mode, google_aio, gemini, perplexity, chatgpt, claude} |

@@ -2,7 +2,7 @@
 
 # GEO Measurement Protocol
 
-Version 1.0.0, 2026-09-28. Author: Lucas Ferraz. License: CC BY 4.0.
+Version 2.0.0, 2026-12-29. Author: Lucas Ferraz. License: CC BY 4.0.
 
 This document defines a manual, reproducible procedure to observe whether a
 brand or a URL is mentioned, recommended, cited as a source or linked by
@@ -178,9 +178,11 @@ not_neutralized` and discarded from all metrics.
   window and a new search.
 - **Why three.** AI answers vary between runs of the same question on the
   same surface. One run is an anecdote. Three is the smallest odd number
-  that allows a majority reading: a result is `stable` when it repeats in at
-  least 2 of 3 rounds, and `oscillating` otherwise. More rounds improve
-  precision and are welcome, but the protocol requires at least three.
+  that gives a majority outcome, but a majority is not evidence of
+  stability: with a yes or no outcome, at least 2 of 3 rounds always agree.
+  A result is `stable` only when every valid round agrees (section 9). More
+  rounds improve precision and are welcome, but the protocol requires at
+  least three.
 - **Time window.** All rounds of one wave (every prompt, every surface) are
   run inside a declared window, recommended at 48 hours or less, so that a
   model update does not split the wave. Record start and end timestamps.
@@ -280,9 +282,17 @@ only variant uses `R` instead of `M`.
 
     avg_position(b) = sum of position(b, round) / M(b)
 
-**Stability** (per prompt and surface): `stable` if the same outcome for
-the brand (present or absent) occurs in at least 2 of the 3 valid rounds,
-`oscillating` otherwise. With fewer than 2 valid rounds, `insufficient`.
+**Stability** (per prompt and surface), for the outcome of the brand
+(present or absent):
+
+- `oscillating`: at least one valid round differs from the others.
+- `stable`: at least 3 valid rounds, all with the same outcome.
+- `insufficient`: fewer than 3 valid rounds, with no difference among them.
+
+Always print `X/N` next to the label. The label describes the rounds that
+were run, not the underlying rate: a brand that appears in half of all
+answers still gives three equal rounds in 1 of every 4 sets of three. The
+Wilson interval for 3 of 3 goes from roughly 0.44 to 1.00.
 
 **AI Overviews trigger rate**
 
@@ -345,8 +355,26 @@ refusal status and would count them as absences.
   to 4 weeks apart, never from a single round or a single wave.
 - Before a change to the measured page, run a baseline wave. After it,
   schedule the follow-up wave 2 to 4 weeks later.
-- A difference smaller than the overlap of the Wilson intervals of the two
-  waves is not reported as a change.
+- **Test the difference itself.** Report a change only when the 95% interval
+  of the difference between the two rates excludes zero. Use Newcombe's
+  hybrid score method, which starts from the Wilson limits of section 9.
+  With `p1`, `l1`, `u1` for the first wave and `p2`, `l2`, `u2` for the
+  second:
+
+      d = p2 - p1
+      lower = d - sqrt( (p2 - l2)^2 + (u1 - p1)^2 )
+      upper = d + sqrt( (u2 - p2)^2 + (p1 - l1)^2 )
+
+  Example: 12 of 60 in the first wave and 20 of 60 in the second is a
+  difference of 13 points, with an interval of roughly -3 to +28 points. It
+  includes zero, so no change is reported.
+- An interval that includes zero does not prove that nothing changed. Write
+  "no change shown with this sample" and publish the interval.
+- The formula treats the rounds as independent. Rounds of the same prompt
+  tend to agree with each other, so a rate that pools several rounds per
+  prompt usually has a real interval wider than the calculated one. When the
+  interval excludes zero by a small margin, repeat the wave before declaring
+  the change.
 
 ## 12. Threats to validity and how to report them
 
@@ -363,7 +391,7 @@ refusal status and would count them as absences.
 
 Every published result should carry a line in this form:
 
-    Protocol v1.0.0 | prompt set v1 (N prompts) | surfaces: ... | channel: ... |
+    Protocol v2.0.0 | prompt set v1 (N prompts) | surfaces: ... | channel: ... |
     location: ... | language: ... | window: YYYY-MM-DD to YYYY-MM-DD |
     valid rounds: V of T (refusals: r) | reader: manual
 
@@ -401,6 +429,20 @@ two parts is too small, present them side by side without crossing.
   each, passing when at least 2 of 3 rounds are valid in at least 2 of the 3
   prompts. Results measured before the change are not compared as the same
   condition.
+
+### Version history
+
+- **2.0.0 (2026-12-29).** Two rules corrected. (1) The `stable` label
+  required 2 of 3 equal rounds, which every set of three yes or no outcomes
+  meets, so it separated nothing. It now requires all valid rounds, at least
+  three, to agree. (2) A change between waves was accepted when the
+  difference exceeded the overlap of the two Wilson intervals, which accepts
+  differences that the sample does not support. The interval of the
+  difference must now exclude zero. Counting rules, rates and Wilson
+  intervals are the same as in 1.0.0, so rates remain comparable. Stability
+  labels and change statements made under 1.0.0 should be recalculated from
+  the round log.
+- **1.0.0 (2026-09-28).** First public version.
 
 ## Related
 
